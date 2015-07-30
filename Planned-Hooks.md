@@ -1,7 +1,7 @@
 # Planned Hooks
 I wanted to open discussion about all the functionality we want to expose to the user in Prism. Let's make our wishlist. I'm just starting off with some basics.
 
-## Mod
+## ModDef
 * void **OnLoad**()
 * void **OnUnload**()
 * void **OnAllModsLoaded**()
@@ -33,9 +33,10 @@ I wanted to open discussion about all the functionality we want to expose to the
  * void **PreDrawMapFullscreen**()
  * void **PostDrawMapFullscreen**()
 
-* void **PostDrawMain**()
+* void **PostDrawMain**()    
+      -> Put these (Pre- & PostDraw_) in a separate hook container?
 
-## Item
+## ItemBehaviour
 * void **Draw**(_Player_ p)
 * void **PreUpdate**(_Player_ p)
  * bool **PreUpdateControls**(_Player_ p) //**True**: update controls, **False**: don't update them

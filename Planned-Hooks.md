@@ -2,24 +2,53 @@
 I wanted to open discussion about all the functionality we want to expose to the user in Prism. Let's make our wishlist. I'm just starting off with some basics.
 
 ## Mod
-* OnLoad
-* OnUnload
-* OnAllModsLoaded
-* Update
-* LateUpdate
-* PreGameDraw
-* PostGameDraw
+* void **OnLoad**()
+* void **OnUnload**()
+* void **OnAllModsLoaded**()
+* void **Update**(_GameTime_ gt)
+* KeyboardState **UpdateKeyboardState**(_KeyboardState_ input)
+
+    `Main.keyState = Keyboard.GetState(); `
+
+    `//Main.keyState = UpdateKeyboardState(Main.keyState);`
+
+* MouseState **UpdateMouseState**(_MouseState_ input)
+
+    `Main.mouseState = Mouse.GetState();    `
+
+    `//Main.mouseState = UpdateMouseState(Main.mouseState);`
+
+* void **LateUpdate**(_GameTime_ gt)
+* void **PreDrawMain**()
+ * void **PreDrawWorldBG**() //Sky/Background
+ * void **PostDrawWorldBG**()
+ * void **PreDrawWorldFG**() //Walls/Tiles
+ * void **PostDrawWorldFG**()
+ * void **PreDrawEntities**() //NPCs, players, etc; they're all kinda scattered everywhere so bleh
+ * void **PostDrawEntities**()
+ * void **PreDrawInterface**()
+ * void **PostDrawInterface**()
+ * void **PreDrawMapWindow**()
+ * void **PostDrawMapWindow**()
+ * void **PreDrawMapFullscreen**()
+ * void **PostDrawMapFullscreen**()
+
+* void **PostDrawMain**()
 
 ## Item
-* Draw
-* Update
-* OnEquip
-* OnUnequip
-* OnPickup
-* OnUse
-* OnBuy
-* OnCraft
-* PreReforge
-* PostRefoge
-* OnHitPlayer
-* OnHitNPC
+* void **Draw**(_Player_ p)
+* void **PreUpdate**(_Player_ p)
+ * bool **PreUpdateControls**(_Player_ p) //**True**: update controls, **False**: don't update them
+ * void **PostUpdateControls**(_Player_ p)
+ * void **PreChatNPC**(_Player_ p)
+* void **PostUpdate**(_Player_ p)
+* bool? **OnEquip**(_Player_ p, _Item_ equip) //**True**: equip, **False**: don't equip, **null**: let vanilla handle
+* bool? **OnUnequip**(_Player_ p, _Item_ equip) //**True**: unequip, **False**: leave thing equipped, **null**: let vanilla handle
+* bool? **OnPickup**(_Player_ p, _Item_ stack) //**True**: Item goes into inv, **False**: it doesn't, **null**: vanilla
+* bool? **OnUse**(_Player_ p, _Item_ item) //Same thing lmao
+* bool? **OnBuy**(_Player_ p, _NpcDef_ npc, int npcShop, Item item)
+* bool? **OnCraft**(_Player_ p, _Recipe_ r) //To get the item, _r.createItem_
+* bool? **PreReforge**(_Player_ p, _Item_ item)
+* void **PostRefoge**(_Player_ p, _Item_ item)
+* bool? **OnHitPlayer**(_Player_ plr, _Player_ target, **out** _int_ dmg, **out** _float_ knockback)
+* bool? **OnHitNPC**(_Player_ plr, _NPC_ target, **out** _int_ dmg, **out** _float_ knockback)

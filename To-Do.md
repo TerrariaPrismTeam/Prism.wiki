@@ -10,6 +10,8 @@
 * More [`Item`|`NPC`|`Projectile`|`Tile`]`Behaviour` hooks
 * `Player`, `WorldGen`, `UI`, `Netplay`, ... hooks
 * Finish Town NPC support (chat, display names, shop etc) (integrate with custom UI support later on?)
+* Mod enabling/disabling, mod sets
+* Exception UI page (use UI API when support has been added?)
 
 -----
 
@@ -20,7 +22,7 @@
 * Custom sfx
 * Custom gores
 * Custom dusts
-* Netplay support
+* Netplay support (mod syncing, API)
 
 -----
 
@@ -39,6 +41,7 @@
 * Custom invasions & wave event thingies
 * Custom achievements (not synced with Steam, obviously)
 * Custom `TileEntities`
+* Custom options
 
 -----
 

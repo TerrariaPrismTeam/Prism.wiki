@@ -1,4 +1,3 @@
-# To-Do
 **A semi-categorised/ordered *(but incomplete)* to-do list.**
 
 ===========================================

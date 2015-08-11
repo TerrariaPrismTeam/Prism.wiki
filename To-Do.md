@@ -1,5 +1,5 @@
-# TODO
-**A semi-categorised/ordered *(but incomplete)* todo list.**
+# To-Do
+**A semi-categorised/ordered *(but incomplete)* to-do list.**
 
 ===========================================
 
@@ -23,7 +23,7 @@ __Things that should supported in the initial release__
 * Custom tiles (currently unimplemented)
 * Custom walls
 * Custom buffs
-* Custom UI (both game menu & ingame) support
+* Custom UI (both game menu & in-game) support
 * Custom sound effects
 * Custom gores
 * Custom dusts
@@ -36,7 +36,7 @@ __Things that should supported in the initial release__
 __Details, not that important, but should be implemented nontheless (but not necessarily in the first release)__
 * Custom mounts
   * Custom minecarts
-* Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` alredy, but it has no effect.)
+* Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` already, but it has no effect.)
 * Custom fishing items
   * Custom items in crates
 * Custom fishing poles (if not a combination of item useStyle/channel + projectile aiStyle + [item|projectile] fishing power)
@@ -51,7 +51,7 @@ __Things meant to be done in a future release__
 * Biome API
   * Integrate with BGM API?
   * Integrate with NPC spawning API?
-* Custom invasions & wave event (eg. pumpkin moon) support: messages, progressbar
+* Custom invasions & wave event (e.g. pumpkin moon) support: messages, progress bar, etc.
 * Custom achievements (not synced with Steam, obviously)
   * Custom achievement conditions
 * Custom `TileEntities`

@@ -3,33 +3,43 @@
 
 ===========================================
 
-* Anything marked with ```TODO``` in the source code (mostly cleanup or stuff to do when support for something else has been added)
+* Anything marked with ```//TODO``` in the source code (mostly cleanup or stuff to do when support for something else has been added) (just grep for that string)
 
 -----
 
-* More [`Item`|`NPC`|`Projectile`|`Tile`]`Behaviour` hooks
+__Things with partial support, but needs to be completed. OR Things with a high priority__
+* More [`Item`|`NPC`|`Projectile`|`Tile`|`Game`]`Behaviour` hooks
 * `Player`, `WorldGen`, `UI`, `Netplay`, ... hooks
-* Finish Town NPC support (chat, display names, shop etc) (integrate with custom UI support later on?)
-* Mod enabling/disabling, mod sets
+* Finish Town NPC support (spawn, chat, display names, shop etc) (integrate with custom UI support later on?)
+* Mod enabling/disabling (either support it or remove it altogether)
+  * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
 
 -----
 
+__Things that should supported in the initial release__
+* Custom NPC spawning
+  * + global NpcBehaviour spawning hooks
 * Custom tiles (currently unimplemented)
 * Custom walls
 * Custom buffs
 * Custom UI (both game menu & ingame) support
-* Custom sfx
+* Custom sound effects
 * Custom gores
 * Custom dusts
-* Netplay support (mod syncing, API)
+* Netplay support
+  * Netplay API (custom messages etc)
+  * Send mods to sync (-> cross-platform problems?) or check loaded mods & load order, to avoid conflicts?
 
 -----
 
+__Details, not that important__
 * Custom mounts
+  * Custom minecarts
 * Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` alredy, but it has no effect.)
-* Custom items in crates
-* Custom fishing poles (if not a combination of item usestyle/channel + projectile aistyle + [item|projectile] fishing power)
+* Custom fishing items
+  * Custom items in crates
+* Custom fishing poles (if not a combination of item useStyle/channel + projectile aiStyle + [item|projectile] fishing power)
 * Custom yoyos (see above)
 * Custom dyes
 * Custom hair dyes
@@ -37,12 +47,19 @@
 
 -----
 
+__Things meant to be done in a future release__
 * Biome API
-* Custom invasions & wave event thingies
+  * Integrate with BGM API?
+  * Integrate with NPC spawning API?
+* Custom invasions & wave event (eg. pumpkin moon) support: messages, progressbar
 * Custom achievements (not synced with Steam, obviously)
+  * Custom achievement conditions
 * Custom `TileEntities`
 * Custom options
+* Nicer NPC drop table API
 
 -----
 
+__Rough ideas__
 * Custom injection support (???)
+  * Would require checking mods for injections, etc...

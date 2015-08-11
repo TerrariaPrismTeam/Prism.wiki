@@ -1,6 +1,6 @@
-**A semi-categorised/ordered *(but incomplete)* to-do list.**
+#### A semi-categorised/ordered *(but incomplete)* to-do list.
 
-===========================================
+-----
 
 * Anything marked with ```//TODO``` in the source code (mostly cleanup or stuff to do when support for something else has been added) (just grep for that string)
 

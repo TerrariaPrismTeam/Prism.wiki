@@ -33,7 +33,7 @@ __Things that should supported in the initial release__
 
 -----
 
-__Details, not that important__
+__Details, not that important, but should be implemented nontheless (but not necessarily in the first release)__
 * Custom mounts
   * Custom minecarts
 * Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` alredy, but it has no effect.)

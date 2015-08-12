@@ -55,7 +55,7 @@ __Things meant to be done in a future release__
   * Integrate with BGM API?
   * Integrate with NPC spawning API?
 * Custom invasions & wave event (e.g. pumpkin moon) support: messages, progress bar, etc.
-* Custom achievements (not synced with Steam, obviously)
+* Custom achievements (~~not synced with Steam, obviously~~ could be put on the Steam cloud, but they won't be visible as achievements in Steam)
   * Custom achievement conditions
 * Custom `TileEntities`
 * Custom options

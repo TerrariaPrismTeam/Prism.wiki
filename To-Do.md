@@ -15,6 +15,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
 * Mod enabling/disabling (either support it or remove it altogether)
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
+* Player & World saving & loading support
 
 -----
 
@@ -26,6 +27,7 @@ __Things that should supported in the initial release__
 * Custom buffs
 * Custom UI (both game menu & in-game) support
 * Custom sound effects
+* Custom prefixes
 * Custom gores
 * Custom dusts
 * Netplay support

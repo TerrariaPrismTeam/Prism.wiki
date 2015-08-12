@@ -16,6 +16,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
 * Player & World saving & loading support
+  * Steam Cloud support?
 
 -----
 
@@ -55,10 +56,11 @@ __Things meant to be done in a future release__
   * Integrate with BGM API?
   * Integrate with NPC spawning API?
 * Custom invasions & wave event (e.g. pumpkin moon) support: messages, progress bar, etc.
-* Custom achievements (~~not synced with Steam, obviously~~ could be put on the Steam cloud, but they won't be visible as achievements in Steam)
+* Custom achievements (~~not synced with Steam, obviously~~ could be put on the Steam Cloud, but they won't be visible as achievements in Steam)
   * Custom achievement conditions
 * Custom `TileEntities`
 * Custom options
+  * Steam Could support?
 * Nicer NPC drop table API
 
 -----

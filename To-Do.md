@@ -16,7 +16,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
 * Player & World saving & loading support
-  * Steam Cloud support?
+  * ~~Steam Cloud support?~~ already in, by changing the clould paths in the TMain ctor
 
 -----
 

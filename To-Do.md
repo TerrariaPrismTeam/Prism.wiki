@@ -52,6 +52,7 @@ __Details, not that important, but should be implemented nontheless (but not nec
 * Chest support
 * Sign support
 * Wiring support
+* Chain (grappling hook etc) & laser support
 
 -----
 

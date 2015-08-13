@@ -49,8 +49,9 @@ __Details, not that important, but should be implemented nontheless (but not nec
 * Custom dyes
 * Custom hair dyes
 * Minimap-related tile stuff
-* Custom chests
-* Custom signs
+* Chest support
+* Sign support
+* Wiring support
 
 -----
 

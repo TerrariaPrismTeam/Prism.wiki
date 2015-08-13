@@ -28,9 +28,6 @@ __Things that should supported in the initial release__
 * Custom buffs
 * Custom UI (both game menu & in-game) support
 * Custom sound effects
-* Custom prefixes
-* Custom gores
-* Custom dusts
 * Netplay support
   * Netplay API (custom messages etc)
   * Send mods to sync (-> cross-platform problems?) or check loaded mods & load order, to avoid conflicts?
@@ -38,6 +35,9 @@ __Things that should supported in the initial release__
 -----
 
 __Details, not that important, but should be implemented nontheless (but not necessarily in the first release)__
+* Custom prefixes
+* Custom gores
+* Custom dusts
 * Custom mounts
   * Custom minecarts
 * Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` already, but it has no effect.)

@@ -62,6 +62,7 @@ __Things meant to be done in a future release__
 * Custom options
   * Steam Could support?
 * Nicer NPC drop table API
+* Nicer NPC spawning API
 * Custom Item UseStyles
 * Custom Item HoldStyles
 

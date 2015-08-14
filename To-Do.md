@@ -28,7 +28,6 @@ __Things that should supported in the initial release__
 * Custom walls
 * Custom buffs
 * Custom UI (both game menu & in-game) support
-* Custom sound effects
 * Netplay support
   * Netplay API (custom messages etc)
   * Send mods to sync (-> cross-platform problems?) or check loaded mods & load order, to avoid conflicts?

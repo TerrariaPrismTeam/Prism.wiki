@@ -26,7 +26,6 @@ __Things that should be supported in the initial release__
   * + global NpcBehaviour spawning hooks
 * Custom tiles (currently unimplemented)
 * Custom walls
-* Custom buffs
 * Custom UI (both game menu & in-game) support
 * Netplay support
   * Netplay API (custom messages etc)

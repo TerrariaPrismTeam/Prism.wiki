@@ -21,7 +21,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
 
 -----
 
-__Things that should supported in the initial release__
+__Things that should be supported in the initial release__
 * Custom NPC spawning
   * + global NpcBehaviour spawning hooks
 * Custom tiles (currently unimplemented)

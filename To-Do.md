@@ -16,7 +16,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
 * Mod enabling/disabling (either support it or remove it altogether)
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
-* Player & World saving & loading support
+* World saving & loading support
   * ~~Steam Cloud support?~~ already in, by changing the clould paths in the TMain ctor
 
 -----
@@ -37,9 +37,7 @@ __Details, not that important, but should be implemented nontheless (but not nec
 * Custom prefixes
 * Custom gores
 * Custom dusts
-* Custom mounts
-  * Custom minecarts
-    * Custom minecart track parts
+* Custom minecart track parts
 * Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` already, but it has no effect.)
 * Custom fishing items
   * Custom items in crates

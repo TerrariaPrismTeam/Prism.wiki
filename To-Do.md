@@ -16,8 +16,7 @@ __Things with partial support, but needs to be completed. OR Things with a high 
 * Mod enabling/disabling (either support it or remove it altogether)
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
-* World saving & loading support
-  * ~~Steam Cloud support?~~ already in, by changing the clould paths in the TMain ctor
+* Steam cloud support for player & world .prism files
 
 -----
 

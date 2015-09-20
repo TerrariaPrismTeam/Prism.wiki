@@ -8,10 +8,13 @@
 -----
 
 __Things with partial support, but needs to be completed. OR Things with a high priority__
-* More [`Item`|`NPC`|`Projectile`|`Tile`|`Game`]`Behaviour` hooks
+* More [`Item`|`Mount`|`NPC`|`Projectile`|`Tile`|`Game`]`Behaviour` hooks
 * `Player`, `WorldGen`, `UI`, `Netplay`, ... hooks
-  * Player/... drawing layers?
+  * Player/UI/... drawing layers?
   * WorldGen tasks?
+* Tile/Wall drop items
+* Create a `TileBHandler` when one is placed.
+* Recipe Item-/TileGroups
 * Finish Town NPC support (spawn, chat, display names, shop etc) (integrate with custom UI support later on?)
 * Mod enabling/disabling (either support it or remove it altogether)
   * Mod sets (?)
@@ -23,8 +26,6 @@ __Things with partial support, but needs to be completed. OR Things with a high 
 __Things that should be supported in the initial (non-prerelease) release__
 * Custom NPC spawning
   * + global NpcBehaviour spawning hooks
-* Custom tiles (currently unimplemented)
-* Custom walls
 * Custom UI (both game menu & in-game) support
 * Netplay support
   * Netplay API (custom messages etc)
@@ -36,17 +37,17 @@ __Details, not that important, but should be implemented nontheless (but not nec
 * Custom prefixes
 * Custom gores
 * Custom dusts
-* Custom minecart track parts
 * Custom quest items (i.e. register as quest item for Angler/Dye Trader/Custom Town NPC, items can be marked as `Quest Item` already, but it has no effect.)
 * Custom fishing items
   * Custom items in crates
 * Custom fishing poles (if not a combination of item useStyle/channel + projectile aiStyle + [item|projectile] fishing power)
 * Custom yoyos (see above)
+* Custom minecart track parts (see above, or simple `TileBehaviour` stuff)
 * Custom dyes
 * Custom hair dyes
-* Minimap-related tile stuff
+* Minimap-related tile stuff (tile/wall colours, mouseover text)
 * Chest support
-* Sign support
+* Sign support (`TileDef.Subtypes.IsSign` exists, but I don't know if that's enough)
 * Wiring support
 * Chain (grappling hook etc) & laser support
 
@@ -59,7 +60,7 @@ __Things meant to be done in a future release__
 * Custom invasions & wave event (e.g. pumpkin moon) support: messages, progress bar, etc.
 * Custom achievements (~~not synced with Steam, obviously~~ could be put on the Steam Cloud, but they won't be visible as achievements in Steam)
   * Custom achievement conditions
-* Custom `TileEntities`
+* ~~Custom `TileEntities`~~ `TileEntities` are used to contain `TileBehaviours`.
 * Custom options
   * Steam Could support?
 * Nicer NPC drop table API

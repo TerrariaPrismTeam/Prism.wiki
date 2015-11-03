@@ -8,12 +8,12 @@
 -----
 
 __Things with partial support, but needs to be completed. OR Things with a high priority__
+* Create a `TileBHandler` when one is placed.
 * More [`Item`|`Mount`|`NPC`|`Projectile`|`Tile`|`Game`]`Behaviour` hooks
 * `Player`, `WorldGen`, `UI`, `Netplay`, ... hooks
   * Player/UI/... drawing layers?
   * WorldGen tasks?
 * Tile/Wall drop items
-* Create a `TileBHandler` when one is placed.
 * Recipe Item-/TileGroups
 * Finish Town NPC support (spawn, chat, display names, shop etc) (integrate with custom UI support later on?)
 * Mod enabling/disabling (either support it or remove it altogether)

@@ -14,9 +14,9 @@ __Things with partial support, but needs to be completed. OR Things with a high 
   * Player/UI/... drawing layers?
   * WorldGen tasks?
 * Tile/Wall drop items
-* Recipe Item-/TileGroups
 * Finish Town NPC support (spawn, chat, display names, shop etc) (integrate with custom UI support later on?)
 * Mod enabling/disabling (either support it or remove it altogether)
+  * At least display which mods are loaded (+ info? mod options (when supported)?)
   * Mod sets (?)
 * Exception UI page (use UI API when support has been added?)
 * Steam cloud support for player & world .prism files

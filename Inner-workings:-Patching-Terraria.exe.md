@@ -32,7 +32,7 @@ Terraria 1.3.0.8's version number was internally still 1.3.0.7, so that had to b
 
 Method wrapping is an action that substitutes a vanilla method with a fake one that calls in to Prism code to execute custom code.
 
-This is the most used method to create [IL hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks.).
+This is the most used method to create [IL hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks).
 
 If you encounter `Real...` methods or things starting with `P_`, do not use them (unless you really know what you're doing), as these are required for Prism to work.
 

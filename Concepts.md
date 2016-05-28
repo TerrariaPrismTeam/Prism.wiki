@@ -22,7 +22,7 @@ An example of a well-formed `ModDef` class can be found [here](https://github.co
 
 ### ContentHandler
 
-The mod's `ContentHandler` declares all `ObjectDef`s, as well as the mod's global behaviours, such as `GameBehaviour`.
+The mod's `ContentHandler` declares all `ObjectDef`s, as well as the mod's global behaviours, such as `GameBehaviour`. It is a class that inherits from `Prism.API.ContentHandler`.
 
 An example of a well-formed `ContentHandler` class can be found [here](https://github.com/TerrariaPrismTeam/Prism/blob/develop/Prism.ExampleMod/Content.cs).
 
@@ -30,13 +30,13 @@ An example of a well-formed `ContentHandler` class can be found [here](https://g
 
 ### ObjectDef
 
-An `ObjectDef` is a definition of a contentent object, such as `ItemDef` and `NpcDef`. `ObjectDef`s contain stat info, references to its used resoruces (e.g. texture files), as well as the constructor for its behaviour.
+An `ObjectDef` is a definition of a contentent object, such as `Prism.API.Defs.ItemDef` and `NPrism.API.Defs.pcDef`. `ObjectDef`s contain stat info, references to its used resoruces (e.g. texture files), as well as the constructor for its behaviour.
 
 `ObjectDef`s are declared in the `ConntentHandler` implementation of a mod.
 
 ### ObjectRef
 
-An `ObjectRef` is a reference to an `ObjectDef`. It can point to any `ObjectDef` of any mod, or any vanilla object. Examples of these are `ItemRef` and `NpcRef`.
+An `ObjectRef` is a reference to an `ObjectDef`. It can point to any `ObjectDef` of any mod, or any vanilla object. Examples of these are `Prism.API.Defs.ItemRef` and `Prism.API.Defs.NpcRef`.
 
 `ObjectRef`s were created to make the lookup of `ObjectDef` more safe than using a single ID (such as vanilla does) or or a string dictionary lookup (such as tConfig and tAPI did).
 
@@ -60,7 +60,7 @@ When given the mod's `ModInfo` or internal name and the object's internal name, 
 
 ## ObjectBehaviour
 
-An `ObjectBehaviour` defines the behaviour of an `ObjectDef` by overriding several hook methods.
+An `ObjectBehaviour` defines the behaviour of an `ObjectDef` by overriding several hook methods. It is a class that inherits from `Prism.API.Behaviours.<type>Behaviour`.
 
 An example of a well-formed `ObjectBehaviour` class can be found [here](https://github.com/TerrariaPrismTeam/Prism/blob/develop/Prism.ExampleMod/Behaviours/NPC/PizzaGodBehaviour.cs).
 

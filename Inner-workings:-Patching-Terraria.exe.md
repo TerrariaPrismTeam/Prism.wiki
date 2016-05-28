@@ -16,6 +16,8 @@ Patching `Terraria.exe` to `Prism.Terraria.dll` consists of several passes.
 
 All private, 'hidden' variables and methods are first made public, for ease-of-use.
 
+The code that calls all of these passes (and thus controls the whole patching process) can be found [here](https://github.com/TerrariaPrismTeam/Prism/blob/develop/Prism.Injector/Patcher/TerrariaPatcher.cs#L148).
+
 ### IL injection
 
 The biggest pass consists of injection custom IL code. It is used to remove limitations (e.g. maximum player HP) and allow for the injection of custom content.

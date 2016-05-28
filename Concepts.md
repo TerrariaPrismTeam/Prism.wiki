@@ -68,7 +68,7 @@ An example of a well-formed `ObjectBehaviour` class can be found [here](https://
 
 Hooks are a special kind of method used in `ObjectBehaviour`s. These are usually used to add extra functionality or to override vanilla behaviour.
 
-If a distinction from other kinds of 'hooks' is required, these are called [Mod hooks](https://github.com/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks.).
+If a distinction from other kinds of 'hooks' is required, these are called [Mod hooks](https://github.com/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks).
 
 ## Resources
 

@@ -32,8 +32,8 @@ All entity definitions are loaded: buffs, items, mounts, NPCs, projectiles, tile
 
 ### Load entity behaviours
 
-When an entity definition is requested to create an entity while playing, the overridden [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks.) are collected and stored in a BehaviourHandler, which is then attached to the entity.
+When an entity definition is requested to create an entity while playing, the overridden [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks) are collected and stored in a BehaviourHandler, which is then attached to the entity.
 
-#### Build [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks.)
+#### Build [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks)
 
-When a BehaviourHandler is created, overridden hooks are collected and stored in a list of callable methods, ready to be used when a [Prism hook](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks.) is triggered.
+When a BehaviourHandler is created, overridden hooks are collected and stored in a list of callable methods, ready to be used when a [Prism hook](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks) is triggered.

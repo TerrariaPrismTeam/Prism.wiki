@@ -28,6 +28,8 @@ As you could've guessed, this consists of these steps:
 
 This is where you ended in the previous guide. Call the method you created in the previous step and add the necessary boilerplate so the game won't break.
 
+As you can see, lots of work has to be done to go from injected MSIL to a mod hook!
+
 ## 4. To add a new TBehaviour and BHandler
 
 First of all, create the classes and make sure the behaviour can be instantiated somewhere, and make sure the BHandler can be stored somewhere as well. (The injector adds fields to these to vanilla types for most things.) Then add the BHandler to `HookManager`'s list of tracked `IHookManager`s. Finally, go to step 1 of this guide.

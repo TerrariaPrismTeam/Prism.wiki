@@ -3,7 +3,7 @@
 ## Topics on the public API
 
 * [Concepts](/TerrariaPrismTeam/Prism/wiki/Concepts)
-* [Mod skeleton](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-create-a-new-mod)
+* [HOWTO: Mod skeleton](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-create-a-new-mod)
 
 ## Topics on the inner workings of Prism
 
@@ -12,8 +12,8 @@ Before reading, please read [this](https://github.com/TerrariaPrismTeam/Prism/wi
 * [Patching](/TerrariaPrismTeam/Prism/wiki/Inner-workings:-Patching-Terraria.exe)
 * [Mod loading](/TerrariaPrismTeam/Prism/wiki/Inner-workings:-mod-loading)
 
-* [Adding injection code](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-modify-vanilla-code-in-the-injector)
-* [Adding a new hook](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-add-a-new-hook)
+* [HOWTO: Adding injection code](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-modify-vanilla-code-in-the-injector)
+* [HOWTO: Adding a new hook](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-add-a-new-hook)
 
 ## Developement discussion topics
 

@@ -68,6 +68,8 @@ using (var ilp = aMethodDef.Body.GetILProcessor())
 }
 ```
 
+There is no "magic bullet" to solve issues like these, you simply have to look for the code you want to edit, and then do... something.
+
 ## 3. Helper methods
 
 Some helper methods exist (in `DNHelperExtensions` and `WrapperHelperExtensions`):

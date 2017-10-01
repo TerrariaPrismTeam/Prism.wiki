@@ -4,7 +4,7 @@ When Prism launches, mods are loaded. This is a relatively complex process consi
 
 ## Load vanilla definitions
 
-Before loading mods, vanilla objects are converted into Prism `ObjectDef`s and added to the object list.
+Before loading mods, vanilla objects are converted into Prism `ObjectDef`s and added to the object list. This is done using the `FillVanilla` methods of the `DefHandler`s.
 
 ## Locate and parse ModInfo
 
@@ -28,11 +28,11 @@ The `ContentHandler` is instantiated, the mod's `GameBehaviour` is created and B
 
 ## Load entity definitions
 
-All entity definitions are loaded: buffs, items, mounts, NPCs, projectiles, tiles, walls and recipes. Textures are loaded and bound to the entites, too.
+All entity definitions are loaded: buffs, items, mounts, NPCs, projectiles, tiles, walls and recipes. Textures are loaded and bound to the entites, too. This is, just like the vanilla definitions, done by all `DefHandler`s.
 
 ### Load entity behaviours
 
-When an entity definition is requested to create an entity while playing, the overridden [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks) are collected and stored in a BehaviourHandler, which is then attached to the entity.
+When an entity definition is requested to create an entity while playing, the overridden [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks) are collected and stored in a BehaviourHandler, which is then attached to the entity. See [the preface of this HOWTO](https://github.com/TerrariaPrismTeam/Prism/wiki/HOWTO-add-a-new-hook#0-preface) for more details on this.
 
 #### Build [Mod hooks](/TerrariaPrismTeam/Prism/wiki/Distinction-between-various-types-of-hooks)
 

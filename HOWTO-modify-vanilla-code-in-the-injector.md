@@ -1,6 +1,7 @@
 # How to add code that modifies vanilla
 
 This guide assumes that you have some basic knowledge of MSIL. (It isn't hard to learn if you know C# well enough.)
+It's also not a bad idea to read [this](https://github.com/TerrariaPrismTeam/Prism/wiki/Inner-workings:-Patching-Terraria.exe) first.
 
 ## 0. Preface
 

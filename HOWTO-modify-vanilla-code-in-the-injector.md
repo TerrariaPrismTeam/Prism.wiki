@@ -100,3 +100,5 @@ To see how these two methods play together, see [this code](https://github.com/T
 Now the `Prism.Terraria` assembly contains your delegate hook, but this won't make everything work magically!
 
 Not that there's much to do -- simply attach a method to the delegate [in `TMain.HookWrappedMethods`](https://github.com/TerrariaPrismTeam/Prism/blob/develop/Prism/TMain.cs#L158) and you're done.
+
+The standard place to put these methods is somewhere in the `Prism.Mods.Hooks` namespace.
